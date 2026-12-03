@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest - Find Your Next Read</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">Book<span>Nest.</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#books">Books</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cartButton">🛍️ Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A LITTLE ESCAPE IN EVERY PAGE</p>
+        <h1>Find your next<br><span>great read.</span></h1>
+        <p class="hero-text">Explore stories, discover new ideas and fall in love with reading. Your next favourite book is waiting here.</p>
+        <a class="primary-button" href="#books">Explore Books</a>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1000&q=85" alt="A stack of books">
+        <div class="floating-note">✨ Turn a page.<br>Start an adventure.</div>
+      </div>
+    </section>
+
+    <section class="books-section" id="books">
+      <div class="section-heading">
+        <p class="eyebrow">OUR COLLECTION</p>
+        <h2>Books you'll love</h2>
+        <p>Find a story that speaks to you.</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="Search by book title or author..." aria-label="Search books">
+      </div>
+      <div class="filters">
+        <button class="filter active" data-category="All">All Books</button>
+        <button class="filter" data-category="Fiction">Fiction</button>
+        <button class="filter" data-category="Self-help">Self-help</button>
+        <button class="filter" data-category="Mystery">Mystery</button>
+        <button class="filter" data-category="Romance">Romance</button>
+      </div>
+      <p class="result-count" id="resultCount"></p>
+      <div class="book-grid" id="bookGrid"></div>
+    </section>
+
+    <section class="quote-section">
+      <span class="quote-mark">“</span>
+      <blockquote>A book is a dream that you hold in your hands.</blockquote>
+      <p>— Neil Gaiman</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow">ABOUT BOOKNEST</p>
+        <h2>For the love<br>of reading.</h2>
+      </div>
+      <p>BookNest is a cosy place for curious minds and book lovers. Browse our hand-picked collection, discover different genres and make time for a new adventure every day.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Every reader belongs here.</h2>
+      <p>Have a question or a book suggestion? We'd love to hear from you.</p>
+      <a class="primary-button" href="mailto:hello@booknest.example">Contact Us</a>
+    </section>
+  </main>
+
+  <footer>© 2026 BookNest. Made with ♥ for book lovers.</footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
